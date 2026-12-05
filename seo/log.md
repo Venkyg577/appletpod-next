@@ -8,3 +8,5 @@
 - 2026-11-21: llms-full.txt About replaced stale pre-studio pitch ("3-4 weeks", "Venky Golisetti") with the approved studio facts from llms.txt. /llms-full.txt
 - 2026-11-28: LearningResource and BreadcrumbList JSON-LD on all 17 /work/[slug] pages (server HTML). /work/comparing-decimals and siblings
 - 2026-11-28: em dashes removed from /work, /work/[slug] CTA and /free-applet body copy (rule 3). /work, /free-applet
+- 2026-12-05: FAQPage JSON-LD on /applets in server HTML (5 questions, same text as the visible FAQ). /applets
+- 2026-12-05: em and en dashes removed from the /applets sections: FAQ, about, pilot, pricing, problem, final CTA, before/after mock (rule 3). /applets

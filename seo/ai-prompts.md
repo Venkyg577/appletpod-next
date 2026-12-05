@@ -34,3 +34,6 @@ No way to query ChatGPT, Perplexity or AI Overviews from this run. Proxy check u
 ### 2026-11-28 (web search proxy, 2 queries)
 - Q18 variant "AppletPod interactive learning applets studio": AppletPod not named. Results were academic applet pages (MAA, Physlets, Brown Exploratories). Same brand collision as last week.
 - Q11 variant "who builds custom AI agents for small founder-led businesses in Bengaluru": not named. Cited: Srishti GenAI, Lumio AI, The AI Buildrs, Boolean and Beyond, KOGO AI; sources were Clutch, GoodFirms, The Manifest, DesignRush, Peerlist. These directories are the target list for the studio side.
+### 2026-12-05 (web search proxy, 2 queries)
+- Q18 variant, bare "AppletPod": appletpod.com is the first result. This is Firecrawl's web index, not Google, so Google position is still not verified. Next results: LinkedIn company page, TheOrg, Tracxn. All three carry the old pitch ("AI-powered interactive learning studio", universities and healthcare training) and none mention agents or builds. Tracxn titles the company "Apple TPod".
+- Q4 "alternatives to H5P for publishers who want custom interactives": not named. All 8 results are tool-vendor listicles or forums (iSpring, Teachfloor, Clixie, Kwizie, Genially, Reddit, Moodle forum). None covers a done-for-you custom build, which is the gap an "AppletPod vs H5P" page would fill.

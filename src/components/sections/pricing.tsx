@@ -48,7 +48,7 @@ const tiers = [
       "Instructional design included",
       "We write the storyboard for you",
       "Reviewed by a 10-year EdTech veteran",
-      "Direct communication — no layers",
+      "Direct communication, no layers",
       "Delivered in 5 business days",
     ],
   },

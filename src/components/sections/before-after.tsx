@@ -94,7 +94,7 @@ function BeforePlaceholder() {
           <div className="w-4 h-4 rounded-sm bg-white/90 text-[#2B579A] text-[8px] font-bold grid place-items-center">
             W
           </div>
-          <span className="text-white/80 text-[8px]">Area Worksheet.docx — Word</span>
+          <span className="text-white/80 text-[8px]">Area Worksheet.docx - Word</span>
           <div className="ml-auto flex gap-1.5">
             <div className="w-2.5 h-2.5 rounded-full bg-white/40" />
             <div className="w-2.5 h-2.5 rounded-full bg-white/40" />
@@ -131,7 +131,7 @@ function BeforePlaceholder() {
               <span className="text-[6.5px] text-gray-500">where r is the radius of the circle</span>
             </div>
             <p className="text-[7px] text-gray-700 leading-[1.45]">
-              One way to see why this formula works is to slice the circle into thin sectors and rearrange them into a shape that resembles a rectangle. As the number of slices increases, the shape approaches a perfect rectangle with width πr and height r — giving area πr × r = πr².
+              One way to see why this formula works is to slice the circle into thin sectors and rearrange them into a shape that resembles a rectangle. As the number of slices increases, the shape approaches a perfect rectangle with width πr and height r, giving area πr × r = πr².
             </p>
             <p className="text-[7px] text-gray-700 leading-[1.45]">
               Example: A circle with radius 4 cm has area A = π × 4² = 16π ≈ 50.27 cm². A rectangle 8 cm × 6 cm has area 48 cm². Even though both shapes look similar in size, their areas differ because of the curved boundary.

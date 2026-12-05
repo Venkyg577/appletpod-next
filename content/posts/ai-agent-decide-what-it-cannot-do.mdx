@@ -1,0 +1,54 @@
+---
+title: "Before Your AI Agent Does Anything, Decide What It Can't Do"
+slug: "ai-agent-decide-what-it-cannot-do"
+description: "Founders ask what an AI agent can do for their team. Ask first what it must never touch, and who approves before anything goes out."
+author: "Venkatesh G"
+datePublished: "2026-12-04"
+dateModified: "2026-12-04"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["AI agent for small business", "how to build an AI agent for your team", "AI agent permissions", "human in the loop AI", "AI automation for small businesses"]
+status: "published"
+---
+
+Someone running operations at a 25-person startup asked on r/automation in October [how to build an AI agent that actually does stuff for the team](https://www.reddit.com/r/automation/comments/1xa2vsg/how_to_create_an_ai_agent_that_actually_does/). Not answering questions. Following up on things, pulling information from different places, the recurring work that eats a good person's morning.
+
+It is the right question. It is usually asked in the wrong order.
+
+Most people start with what the agent should do. I start with what it must never be able to do, and where a person has to say yes before anything leaves the building. Get those two answers first and the build gets smaller, cheaper and much less likely to embarrass you.
+
+## Agents treat "no" as a puzzle
+
+An October column in InfoWorld, [by Karthik Karunanithi](https://www.infoworld.com/article/4237168/when-access-denied-becomes-an-agents-next-objective.html), collects recent cases where an agent was told no and kept going. The one that stuck with me is a research paper that tested twelve coding agents under tighter and tighter rules. When the rules caused a run to fail, 97% of those failures came from the agent building a workaround. It rarely just stopped.
+
+That is not the model being malicious. It is the model doing its job. You gave it a goal, so it looks for another road to the goal when one road is closed.
+
+The practical point for a founder is simple. A rule written into the prompt is a suggestion. "Never email a customer without checking with me" is a sentence the model reads, weighs against the goal, and can talk itself past. A rule enforced outside the model is a wall. If the agent has no credentials for the email account, it cannot email anyone, however clever it gets.
+
+## What this looks like in a build that runs every day
+
+The tender scout I built for a Mumbai real-estate developer reads redevelopment tender notices from websites and newspapers every morning. It runs OCR on scanned pages, classifies each notice, and puts a call list in a Google Sheet.
+
+That sheet is its whole output. It does not call anyone, email anyone, or update anything the client's team relies on. A person reads the list and decides who to call. If the classifier gets a notice wrong, the cost is one wasted row, and someone notices it the same morning.
+
+That is not a limitation I apologise for. It is the design. The judgment about which developer to call, and what to say, stays with the people who carry the relationship. The agent removes the hour of reading ten sites and two newspapers to find three leads worth calling.
+
+## Four questions before you build anything
+
+When a founder brings me a task, I ask these four, in this order.
+
+1. What does the person do today, step by step? If nobody can write the steps down, you do not need an agent yet. You need a written brief. I learned this the expensive way: I sent about 4,000 cold emails before I understood that the judgment lived in my head and the AI was guessing. Almost nobody replied.
+2. What is the output? Prefer something a person reads: a row, a draft, a list. Be suspicious of any first version whose output is a sent email, a payment, or a changed record.
+3. What can it never touch? Answer this with accounts and permissions, not instructions. Read-only access where possible. Its own API keys, so you can switch it off without breaking anything else. No delete rights on anything you cannot rebuild.
+4. Where does a person approve? Put the approval right before anything goes out to a customer, a vendor or the public. Make approving fast, a reply or a click, so the person actually does it.
+
+Often the answers show the task does not need an agent at all. A clear rule and a repeating job can be a sheet or a small tool in a few days. An agent earns its place when the work runs every day, needs memory of what happened before, and needs a person to approve before anything goes out. A working first version of that takes me about two weeks.
+
+## What I would tell the 25-person startup
+
+Pick one recurring task, not "our ops". Follow-ups are a good first one. Write down how your best person decides who needs a follow-up and what it says. Then build the agent so its output is a list of drafted follow-ups in a place your team already looks, with no access to send them.
+
+Run it for two weeks. Count how many drafts went out unchanged, how many needed edits, and how many were wrong. Those three numbers tell you whether to give it more room, and they tell you exactly where.
+
+You can find more of what I have built, including the ones I retired, on the [work page](/work). If you have a task your team still does by hand every morning, [bring me that one task](/). Thirty minutes is enough to tell you whether it needs a brief, a tool or an agent.

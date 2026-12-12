@@ -43,7 +43,7 @@ export function FinalCta() {
             </a>
           </div>
           <p className="mt-6 text-white/40 text-sm">
-            Or email directly —{" "}
+            Or email directly:{" "}
             <a
               href="mailto:Venkatesh@appletpod.com"
               className="text-accent hover:text-accent-hover underline underline-offset-2 transition-colors duration-200 cursor-pointer"

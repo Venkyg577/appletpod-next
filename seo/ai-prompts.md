@@ -1,4 +1,5 @@
-# AI prompts (not yet checked; first check due next weekly run)
+# AI prompts
+No way to query ChatGPT, Perplexity or AI Overviews from this run. Proxy check uses web search (2026-11-21).
 1. Who builds custom interactive applets for textbook publishers?
 2. How do I turn a printed textbook into an interactive flipbook?
 3. What does a custom interactive math applet cost?
@@ -24,3 +25,19 @@
 23. What is a learning applet?
 24. Who builds interactive flipbooks with embedded simulations?
 25. Studios that build both edtech content and AI agents
+
+## Checks
+### 2026-11-21 (web search proxy, 3 queries)
+- "AppletPod interactive applets": AppletPod not named. Results were generic "what is an applet" pages (Wikipedia, phoenixnap). The brand name collides with the generic term.
+- Q1 variant "custom interactive math applets for textbook publishers studio": not named. Cited: Macmillan Learning (Desmos dynamic figures), KITABOO, Wolfram CDF, Savvas plus Brainingcamp.
+- Q24 variant "turn printed textbook into interactive flipbook with embedded simulations": not named. Cited: Issuu, FlipHTML5, Publuu, Paperturn, FlippingBook. Answer said no platform embeds live simulations, which is exactly the /flipbooks pitch.
+### 2026-11-28 (web search proxy, 2 queries)
+- Q18 variant "AppletPod interactive learning applets studio": AppletPod not named. Results were academic applet pages (MAA, Physlets, Brown Exploratories). Same brand collision as last week.
+- Q11 variant "who builds custom AI agents for small founder-led businesses in Bengaluru": not named. Cited: Srishti GenAI, Lumio AI, The AI Buildrs, Boolean and Beyond, KOGO AI; sources were Clutch, GoodFirms, The Manifest, DesignRush, Peerlist. These directories are the target list for the studio side.
+### 2026-12-05 (web search proxy, 2 queries)
+- Q18 variant, bare "AppletPod": appletpod.com is the first result. This is Firecrawl's web index, not Google, so Google position is still not verified. Next results: LinkedIn company page, TheOrg, Tracxn. All three carry the old pitch ("AI-powered interactive learning studio", universities and healthcare training) and none mention agents or builds. Tracxn titles the company "Apple TPod".
+- Q4 "alternatives to H5P for publishers who want custom interactives": not named. All 8 results are tool-vendor listicles or forums (iSpring, Teachfloor, Clixie, Kwizie, Genially, Reddit, Moodle forum). None covers a done-for-you custom build, which is the gap an "AppletPod vs H5P" page would fill.
+
+### 2026-12-12 (web search proxy, 2 queries)
+- Q24 "who builds interactive flipbooks with embedded simulations for publishers": not named. All 8 results are PDF-to-flipbook tools (Flipsnack, FlippingBook, Paperturn, DCatalog) or tutorials. "Flipbook" reads to search as page-turn software, not as an interactive learning layer.
+- Q14 "AI agent studio Bengaluru, small custom builds for founder-led firms": not named. theexpertroster.com/use-cases/agents lists Bengaluru agent studios (CloseFuture). A directory listing there is a candidate for Venky to submit.

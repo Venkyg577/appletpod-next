@@ -80,7 +80,7 @@ export function FlipbooksHero() {
           <p className="mt-6 text-lg md:text-xl text-charcoal/60 leading-relaxed font-light">
             A textbook explains the concept. The student still gets it wrong in
             the exam. Flipbooks take the book you already have and add an
-            interactive layer — an{" "}
+            interactive layer: an{" "}
             <a
               href="https://demos.appletpod.com/comparing-fractions/"
               target="_blank"

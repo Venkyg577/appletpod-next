@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const values = [
   {
-    title: "Your book, activated — not rebuilt.",
+    title: "Your book, activated, not rebuilt.",
     desc: "We add to what you have. No rewriting the curriculum, no new authoring tool to learn.",
   },
   {
@@ -17,7 +17,7 @@ const values = [
   },
   {
     title: "Speed that's real.",
-    desc: "A static page to a live interactive one in about 24 hours, because the workflow is built different — not because corners get cut.",
+    desc: "A static page to a live interactive one in about 24 hours, because the workflow is built different, not because corners get cut.",
   },
   {
     title: "You talk to the builder.",

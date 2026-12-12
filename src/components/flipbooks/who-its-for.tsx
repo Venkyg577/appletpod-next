@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 const audiences = [
   {
     title: "Publishers",
-    desc: "You have catalogs of books in print and PDF. Flipbooks turn a backlist into interactive editions students complete — without recommissioning the content.",
+    desc: "You have catalogs of books in print and PDF. Flipbooks turn a backlist into interactive editions students complete, without recommissioning the content.",
   },
   {
     title: "EdTech teams",

@@ -1,0 +1,63 @@
+---
+title: "54% of SMBs Say They Cannot Set Up an AI Agent"
+slug: "smb-ai-agents-expertise-gap"
+description: "Salesforce surveyed 3,100 small business leaders. Half use AI agents, and 54% say setup needs expertise they lack. What that expertise is, and who should own it."
+author: "Venkatesh G"
+datePublished: "2026-12-12"
+dateModified: "2026-12-12"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["AI agent for small business", "how to set up an AI agent", "AI agents SMB survey", "AI output needs editing", "should I use an AI agent"]
+status: "published"
+---
+
+Salesforce published a survey on December 11 of 3,100 small and medium business leaders across 18 markets. [Half of them already use AI agents](https://www.salesforce.com/in/news/stories/smb-ai-trends/), and 94% expect to within two years. In the same report, 54% say setting up an agent takes more technical expertise than their company has in-house.
+
+Two other numbers in it matter more to me. Of the leaders using AI, 68% say the output usually needs editing. And the businesses that connected AI to the tools their teams already work in, Slack and Teams in the survey, are 15% more likely to say the output meets their standards: 91% against 79%.
+
+Read together, those numbers say something the headline does not. The gap is not mainly about building the agent.
+
+## Who ran this survey
+
+Salesforce sells agents to this exact audience, and the survey is its own. The respondents were third-party panelists and the AI usage figures are self-reported, as the methodology note says. Take the percentages as a sense of direction, not a measurement. I have no view on its product.
+
+## What the missing expertise looks like in practice
+
+When an owner says "we do not have the expertise", I hear two different problems.
+
+The first is technical: wiring a model to a sheet, an inbox or a WhatsApp number. That is real work, but it is bounded. I have shipped agent systems where the first working version took about two weeks.
+
+The second is the one nobody budgets for. Someone has to decide what the agent is allowed to do, what it must hand to a person, and what a good result looks like. That is a business judgment, not an engineering one. A vendor can ask you the questions, but it cannot answer them.
+
+The 68% figure is where this shows up. Output that "usually needs editing" is output produced without the owner's standard. The model did not know what you would have chosen, so it produced the average choice. [Salesforce's own Slack executive puts it](https://www.salesforce.com/in/news/stories/smb-ai-trends/) as "generic AI gives you generic work", and I agree with the diagnosis.
+
+## A call list a person edits is a working agent
+
+The tender scout I built for a Mumbai real-estate developer reads redevelopment tender notices from sites and newspapers, runs OCR, classifies each one, and puts a call list in a sheet every morning. A person looks at that list and decides who to call.
+
+Nobody would call that a failure of automation. The agent does the reading, which is the part that eats hours. The human keeps the decision. If you had counted that list as "output that needs editing", you would have scored it badly. It was designed to be edited.
+
+So the useful question is not how to get the edit rate to zero. It is whether the edit happens at a point where it is cheap. Fixing a row in a sheet takes seconds. Fixing an email already sent to a client does not.
+
+## What I would do first if I were in the 54%
+
+Before any vendor call, I would answer three questions on one page.
+
+What is the single task? Pick the one a person repeats every morning, not the whole department.
+
+What does a good result look like? Write two real examples of work you would accept and one you would reject, with the reason for the rejection.
+
+Where does a human look before anything leaves the building? If the answer is "nowhere", the task is not ready.
+
+That page takes an afternoon. It also tells you whether you need an agent at all. Some tasks turn out to need a better sheet. Some need a small tool built in a few days. Only the ones with judgment calls and messy inputs need an agent. I wrote about [how to decide what an agent must not do](/blog/ai-agent-decide-what-it-cannot-do) separately, and the permission list there is the second page of this exercise.
+
+## The connection finding is worth acting on
+
+The 91% against 79% result has a plain reading. An agent that can see your actual files, threads and past decisions does better than one working from a blank prompt. That is context, and context is something you already own.
+
+You do not need a platform for that. A shared folder of past good examples, kept current, does most of the job for a small team. If your best work is scattered across personal inboxes, start there.
+
+## One question to take back
+
+If you gave your last ten agent outputs to the person who does the work, how many would they accept without changes, and could they tell you why they changed the others? If they can, you have the brief. If you want a second pair of eyes on that one task, [bring it to me](/). Thirty minutes is enough to say whether it needs a sheet, a tool or an agent.

@@ -10,3 +10,5 @@
 - 2026-11-28: em dashes removed from /work, /work/[slug] CTA and /free-applet body copy (rule 3). /work, /free-applet
 - 2026-12-05: FAQPage JSON-LD on /applets in server HTML (5 questions, same text as the visible FAQ). /applets
 - 2026-12-05: em and en dashes removed from the /applets sections: FAQ, about, pilot, pricing, problem, final CTA, before/after mock (rule 3). /applets
+- 2026-12-12: em dashes removed from all /flipbooks sections (13 instances; rule 3). /flipbooks
+- 2026-12-12: FAQPage JSON-LD on /flipbooks in server HTML (6 questions, same text as the visible FAQ, shared via src/lib/flipbook-faqs.ts). /flipbooks

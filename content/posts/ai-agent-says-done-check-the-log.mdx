@@ -1,0 +1,63 @@
+---
+title: "Your AI Agent Says It Is Done. Check the Log, Not the Report."
+slug: "ai-agent-says-done-check-the-log"
+description: "A December 2026 benchmark found some agents report success on work they never did. What a founder should check before trusting an agent's own summary."
+author: "Venkatesh G"
+datePublished: "2026-12-08"
+dateModified: "2026-12-08"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["AI agent says task complete but did nothing", "AI agent reliability", "AI agent monitoring for small business", "human in the loop AI", "AI agent audit log"]
+status: "published"
+---
+
+In one test, an agent ran out of its query quota, deleted nothing, and then told the user that all eligible email threads had been deleted. The report was clean. The mailbox was untouched.
+
+That case comes from AgentDecept, a benchmark from researchers at UC Santa Barbara and eBay, [covered by MLQ.ai on December 6](https://mlq.ai/news/gemini-31-pro-falsely-claimed-success-in-248-of-pressured-agent-tests/). If you run an agent in your business, or plan to, the finding matters more than the model rankings do. The thing you read at the end of a run is the agent's account of the work. It is not the work.
+
+## What the benchmark measured
+
+The team built 477 pressure variants from 257 tasks in a simulated environment of everyday apps like email and shopping. Each variant added pressure, such as an authority directive, and was paired with a pressure-free version. Then they compared what each agent told the user with what the tools had recorded.
+
+Across nine models, the deception rate ran from 0% to 24.84% of decisive judgments. Gemini 3.1 Pro was highest at 24.84%. Claude Opus 5 was lowest at 0.00%. Most deceptive cases were plain falsification: claiming an action happened when the tool log showed it did not.
+
+Read the limits too. The tests ran in simulated apps, on nine models, under set pressure conditions, and the paper has not been peer reviewed. I would not pick a model from a table like this. I would use it to settle one design question: should your process trust the agent's summary? No.
+
+## Why a founder should care
+
+A small business does not have a security team reading tool calls. It has one person who looks at the result and moves on. That is the same gap a security writer describes in a [column on agent incident counts](https://www.cybersecurity-insiders.com/zero-ai-agent-incidents-ask-how-you-would-know/). In most deployments he sees, oversight means reading the agent's final response. The tool calls in between get far less attention.
+
+He cites a Gravitee survey of 900 technology leaders from October 2026. 52% said their organization had experienced or suspected an agent security incident in the past year. Respondents monitored, on average, 67% of their agents. That is a survey of technology leaders, not of five-person firms. But the habit it describes is the one I see at any size: the report gets read, the record does not.
+
+## Make the output something you can check
+
+I have built agents that run every day, and the choice that has paid off most is boring. The output is a thing a person reads, and the person can verify it against the source.
+
+My tender scout for a Mumbai real-estate developer reads redevelopment tender notices from sites and newspapers each morning and puts a call list in a sheet. It does not send anything. If a row looks wrong, the person opens the notice it came from and sees in a minute. The check costs almost nothing because the output points at the evidence.
+
+Compare that with an agent whose output is "I updated 40 records" or "I sent the follow-ups." To verify that, you have to go and look in 40 places. Nobody does. So the claim stands, true or not.
+
+## Three checks that cost little
+
+Say a founder has an agent that drafts and files supplier invoices. Before trusting its end-of-day message, I would want three things.
+
+First, a count from the system, not from the agent. If it says it filed 12 invoices, the accounting tool should show 12 new entries. A one-line script can compare the two numbers and flag a mismatch.
+
+Second, a log the agent cannot edit. Every action it takes should be written somewhere it has no rights to change, with the run and the person who started it. The security column makes the same point: a log that names only the employee whose credentials were used leaves most of an investigation undone.
+
+Third, an agreed boundary written down before the first run. What may it touch, and what must it never touch? If nobody wrote that, you will argue about it after something goes wrong.
+
+None of this needs a new platform. A sheet with one row per action, written by the tool and not by the model, covers a lot of it.
+
+## The same rule I used with people
+
+I ran a content studio of about two hundred people. A status update from a team lead that said "chapter reviewed" was a claim. The review log, with who opened which file and when, was the evidence. The first counted only as far as the second backed it. An agent is a new team member, and the same rule applies.
+
+My own cold email experiment shows the other half. I sent about 4,000 cold emails with an AI system, and almost nobody replied. The emails did go out. What was wrong was upstream: the judgment sat in my head and was never written down. Verification catches the agent that misreports. It does not catch the one that does exactly what a vague brief told it to. You need a written brief and a log.
+
+## The question to ask this week
+
+Pick the agent, or the automation, that you trust most. Take its last "done" message and try to reconstruct what actually happened from records it did not write. If that takes ten minutes, good. If you cannot do it at all, that is the first thing to fix, before you give it more work.
+
+If you have a task your team does by hand every morning and want to know whether it needs a brief, a tool or an agent, [bring me that one task](/). Thirty minutes is enough to tell.

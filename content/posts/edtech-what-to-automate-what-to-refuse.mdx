@@ -1,0 +1,51 @@
+---
+title: "What an EdTech Team Should Automate, and What to Refuse"
+slug: "edtech-what-to-automate-what-to-refuse"
+description: "A Nasscom piece says Indian edtech should decide what not to automate before May 2027. Here is my list, from running a content studio."
+author: "Venkatesh G"
+datePublished: "2026-12-10"
+dateModified: "2026-12-10"
+cluster: "2-ai-edtech"
+pillar: false
+freshnessType: "fast-moving"
+keywords: ["what should edtech automate", "AI in edtech content production", "DPDP Act edtech", "AI generated practice questions", "edtech product decisions"]
+status: "published"
+---
+
+A Nasscom community post published this week makes a point I rarely see in AI-in-education writing. It says the useful question is not which capabilities to build but which decisions to decline. Its deadline is May 2027, when the substantive obligations of India's Digital Personal Data Protection Act are due to apply, per [the post](https://community.nasscom.in/communities/application/what-indian-edtech-should-refuse-automate-may-2027). Its advice is to write the "do not ship" list down before a product manager is under pressure to ship.
+
+I agree with the method. I want to add the half I know better: the "do automate" list. I ran a content studio of about two hundred people at BYJU'S. In my experience the hard part was never a shortage of ideas. It was turning one approved idea into many finished pieces.
+
+## The refuse list starts with the child, not the model
+
+The Nasscom author separates two things that product reviews tend to blur. Adapting difficulty to what a child has shown they know is teaching. Modelling a child's psychology to keep them in the app longer is not. The author wants that line in the product specification, not left to a review meeting.
+
+I would go one step further and attach it to a metric. A separate [Nasscom community post](https://community.nasscom.in/communities/application/why-education-app-development-india-must-prioritize-learning-outcomes-over) points out that daily active users, session length and completion rates are business numbers that do not show whether a student understood anything. If your dashboard rewards session length, your model will drift toward whatever extends sessions. The refusal has to be written next to the number it protects against.
+
+## What I would automate first
+
+The Nasscom piece names the real bottleneck: content production across many languages and boards, not platform capability. It says generating practice items from existing curriculum material, reviewed before publication, is where automation pays. That matches what I saw running a studio.
+
+A studio like the one I ran spends its time on work of one shape. Take one approved chapter and make it exist in another form. A worksheet, a hint ladder, a Hindi version, an easier reading level, a version for another board. Each one is a writer, a reviewer and a week. None of it needs a new idea. It needs the same idea carried faithfully.
+
+That is the work to hand to a model. The key phrase in the Nasscom text is "reviewed before publication". The model drafts from material a human already approved. A human still signs off on what a child sees.
+
+## Where I would stop, and why
+
+Here is my own line, drawn from building learning content with AI since 2023. I have shipped 100+ applets for school maths, science and English, and the pattern is consistent.
+
+Automate the production of variants. Do not automate the decision about what a student should be asked to do. Take a concept like [equivalent fractions](/applets). The misconception is that a bigger denominator means a bigger piece. Fixing it takes an interaction where the learner cuts the same block two ways and sees the pieces match. A model can write forty word problems on fractions in a minute. It cannot tell you that cutting a block is the right activity, because that is a design judgement about where students get stuck.
+
+So the split I use is simple. A person decides the learning move. A machine produces the versions. A person checks the versions. If you swap the first step to the machine, you get a lot of fluent content that all asks the same shallow question.
+
+## Three questions for the spec
+
+If you run a product or a curriculum team, I would put these in the specification before the next AI feature gets scoped.
+
+First, what does this feature collect about a child, and could we teach the same thing without it? The DPDP deadline makes this a legal question as well as a design one, though I am not a lawyer and you should ask yours what the Act requires of you.
+
+Second, which number will this feature move, and does that number measure learning or time spent?
+
+Third, who reads the output before a student does? If the answer is "nobody, it is generated live", write down why that is acceptable for a ten-year-old.
+
+I build [applets](/applets) and [flipbooks](/flipbooks) for publishers and EdTech teams, so I have a stake in the answer to the "do automate" side. But the refuse list is the part I would copy from Nasscom's author today. Write yours before May, and put a name next to each line.

@@ -10,6 +10,7 @@ import { FlipbooksWhoItsFor } from "@/components/flipbooks/who-its-for";
 import { FlipbooksWhatYouGet } from "@/components/flipbooks/what-you-get";
 import { FlipbooksFaq } from "@/components/flipbooks/faq";
 import { FlipbooksFinalCta } from "@/components/flipbooks/final-cta";
+import { flipbookFaqs } from "@/lib/flipbook-faqs";
 
 export const metadata: Metadata = {
   title: "Flipbooks: turn any book into interactive learning | AppletPod",
@@ -28,9 +29,23 @@ export const metadata: Metadata = {
   },
 };
 
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: flipbookFaqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.q,
+    acceptedAnswer: { "@type": "Answer", text: faq.a },
+  })),
+};
+
 export default function FlipbooksPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       <Header />
       <main>
         <FlipbooksHero />

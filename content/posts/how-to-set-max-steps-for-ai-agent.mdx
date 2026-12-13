@@ -1,0 +1,61 @@
+---
+title: "How to Set a Step Limit on an AI Agent"
+slug: "how-to-set-max-steps-for-ai-agent"
+description: "Framework defaults for agent step limits range from 10 to 20 and none came from your work. How a founder should pick the number and what to do when it trips."
+author: "Venkatesh G"
+datePublished: "2026-12-14"
+dateModified: "2026-12-14"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["how to set max iterations for AI agent", "AI agent step limit", "stop AI agent infinite loop", "AI agent for small business", "AI agent failure modes"]
+status: "published"
+---
+
+LangChain's classic agent executor has used a limit of 15 steps. CrewAI has defaulted to 20. The OpenAI Agents SDK sets 10 turns. Those figures come from [a Startup Fortune guide published on December 12](https://startupfortune.com/how-to-set-max-iterations-for-ai-agent-loops-before-they-spiral/), which cites each project's documentation. The point the guide makes is the one I would make to any founder: none of those numbers was derived from your work.
+
+If you run an agent, or are about to pay someone to build one, there is a setting somewhere that decides how many steps it may take before it is stopped. Someone picked a value for it. Often nobody did, and the framework default is running your business.
+
+## What a step limit is for
+
+Most teams cap spend. A dollar cap is useful, but it only fires after the money is gone. A step limit stops a runaway loop sooner, and it bounds something a dollar cap cannot see: side effects.
+
+The guide gives the example. An agent that sends the same follow-up email eleven times has cost almost nothing in tokens. It has cost a lot in trust with whoever received them. Only a limit on steps, or on repeated actions, notices that.
+
+I think of it the way I thought about deadlines for people. I ran a content studio of about two hundred people. A task with no time limit does not fail. It just sits open and somebody finds it three weeks later. An agent with no step limit does the same thing, faster, and it can act while it waits.
+
+## Pick the number from your own runs
+
+The method in the guide is simple and I would use it as written. Log three things for every run: the step count, the outcome, and the task type. About a week of real use is usually enough. Then filter to successful runs only and look at the 99th percentile of step count. Add roughly a third on top. That is your cap.
+
+Say a founder's invoice-filing agent has a median of 6 steps and a 99th percentile of 22. Those numbers are made up to show the method. A cap near 30 leaves room for the odd long, legitimate run and still stops a spiral.
+
+Why the 99th and not the 95th? The guide's arithmetic: at 10,000 runs a day, a cap at the 95th percentile cuts off one good run in twenty. That is 500 truncated answers a day. A cap at the 99th plus headroom cuts far fewer, and the ones it cuts are mostly runs that were never going to finish.
+
+Two details that founders miss. First, frameworks count differently. In the OpenAI SDK a turn is one model call. In LangGraph the recursion limit counts graph supersteps, and one tool round trip uses two. A limit of 25 there buys about a dozen tool calls. Write down what a step means in your system before you log anything.
+
+Second, use one limit per kind of task. A password-reset agent and a research agent have different shapes. One shared cap tuned for the research agent is a loose leash on the reset agent.
+
+## Catch the loop before the cap does
+
+A cap is the last line. The guide suggests a cheaper first line: flag the same tool call with the same arguments three times in six steps. A person reading the log would spot that pattern in seconds. A loop that is stuck repeats itself, and repeating is easy to detect.
+
+This ties to what I wrote earlier about [checking the log, not the report](/blog/ai-agent-says-done-check-the-log). The agent's own summary will not tell you it looped. The record of calls will.
+
+## Decide what happens when the cap trips
+
+This is the part nobody writes down, and it is a business decision, not a technical one. The guide's rule is the one I would adopt. If the task changes state, such as sending, filing, paying or deleting, fail hard and tell a person. If the task is read-only, return a partial result and label it as partial.
+
+Take my tender scout, the agent that reads redevelopment tender notices for a Mumbai real-estate developer and puts a call list in a sheet each morning. It reads and it writes rows. It sends nothing. If a run hits its limit, a partial list marked as partial is a fine outcome. The person starts the day with some rows instead of none.
+
+Now take an agent that emails customers. A half-finished run there is worse than no run. Some customers got the message and some did not, and nobody knows which. That agent should stop, record where it stopped, and wait for a human.
+
+One more trap: shared budgets. If a parent agent can start sub-agents and each has its own cap, the real ceiling is the cap multiplied by every child. The guide says to share one step budget across the whole tree. Ask whoever builds your system whether they did.
+
+## Questions to ask this week
+
+Open the config of any agent you run. What is the step limit, and who chose it? If the answer is "the default", you have a number nobody checked.
+
+Then ask what happens when it trips. Does a person get told, and does the run leave things half done? If you cannot answer in one sentence, write the answer down before the next run. That is an afternoon of work, and it is the same written brief I ask every founder for before building anything.
+
+If you want a second pair of eyes on an agent you already run, I do a [30-minute call](https://cal.com/venkatesh.g/30min). You can see what I have built on the [work page](/work).

@@ -1,0 +1,59 @@
+---
+title: "Can You Undo What Your AI Agent Just Did?"
+slug: "can-you-undo-what-your-ai-agent-did"
+description: "Before an agent touches anything, sort its actions into two piles: the ones you can reverse and the ones you can't. Design the second pile first."
+author: "Venkatesh G"
+datePublished: "2026-12-15"
+dateModified: "2026-12-15"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["AI agent mistakes undo", "AI agent for small business", "AI agent irreversible actions", "human in the loop AI", "should I use an AI agent"]
+status: "published"
+---
+
+An email that has been sent cannot be unsent. I know this better than most, because about 4,000 cold emails went out from my own setup and almost nobody replied. Nothing I did afterwards could pull one back. The fix was upstream: write down the judgment first, so the next batch is not a guess.
+
+That is the question I now ask before any agent goes live. When it gets something wrong, can I undo it?
+
+## Two piles of actions
+
+A recent [Hindustan Times piece by a Veeam executive](https://www.hindustantimes.com/ht-insight/future-tech/when-an-ai-agent-gets-it-wrong-can-you-undo-it-101797183116269.html) makes the point plainly. An agent with access to a finance system can approve a payment, overwrite a record or delete a file in seconds. Some of that can be restored. A payment sent or an email delivered cannot, and the author says leaders need to know which is which before the agent acts. The vendor sells backup software, so read the argument with that in mind. The sorting exercise stands on its own anyway.
+
+Take every action your agent could perform and put it in one of two piles.
+
+Pile one is reversible: writing a row in a sheet, drafting a reply that sits unsent, tagging a lead, creating a file. If the agent is wrong, you fix the row or delete the draft. The cost is a few minutes.
+
+Pile two is irreversible: sending a message, placing an order, paying a vendor, deleting without a copy, telling a customer something. If the agent is wrong, you need a corrective process, an apology or a refund. The article makes the same distinction. A restore does not help here.
+
+## Start the agent in pile one
+
+The tender scout I built reads redevelopment tender notices from sites and newspapers, runs OCR, classifies them and puts a call list in a sheet every morning. It was designed for a Mumbai real-estate developer. Everything it does is pile one. It writes rows. A person reads the list and decides who to call.
+
+That was not an accident. If the scout misclassifies a notice, a wrong row sits in a sheet until someone deletes it. Nobody gets an email, nobody gets a payment, and nobody is told something false. The human call is the only step that touches the outside world.
+
+Compare that with an agent that is allowed to email the developer's contacts directly. Same model, same OCR, same classifier. One wrong classification now becomes a message in a stranger's inbox. The accuracy of the agent did not change. The cost of a mistake did.
+
+## What to do about pile two
+
+Some pile-two actions are the whole point of the agent. You cannot keep it out of the inbox forever. Three habits help.
+
+First, put a person on the last step. The agent drafts and the owner sends. This costs you the speed of full automation, and it is worth that cost until the agent has a long record of drafts you would have sent unchanged.
+
+Second, narrow the permission. The article talks about clearly defined permissions and safeguards around consequential actions. In practice that means the agent's account can create drafts but has no send button, or can propose an order but not place it. I wrote about this in [Before Your AI Agent Does Anything, Decide What It Can't Do](/blog/ai-agent-decide-what-it-cannot-do).
+
+Third, keep a log you can read. If something goes wrong you need to know what changed before you can fix it. The agent's own summary of what it did is not a log. I covered that in [Your AI Agent Says It Is Done. Check the Log, Not the Report.](/blog/ai-agent-says-done-check-the-log)
+
+## Recovery and prevention answer different questions
+
+One line in the HT piece is worth keeping. Governance decides what an agent may do. Recovery decides what it costs when the agent gets it wrong. Tighter rules lower the odds of a failure. They do not remove it, and an agent working from bad data can follow every rule and still produce a wrong result.
+
+For a small firm, recovery is simple and unglamorous. Keep a copy of anything the agent can overwrite. Know who to call when a wrong message goes out. Decide before launch what the correction looks like for each pile-two action, so you are not inventing it at 9 pm.
+
+## A check you can run this week
+
+Open the list of things your agent, or the agent you are about to buy, can do. Mark each as reversible or not. Count the second pile.
+
+If the count is zero, you are in good shape and can let it run with light supervision. If the count is more than zero, ask who reviews each of those actions before it happens, and what the correction is when it is wrong.
+
+If you want a second pair of eyes on that list, [book a 30-minute call](https://cal.com/venkatesh.g/30min) and bring it. I build these systems, and the first working version usually takes about two weeks. The sorting takes an afternoon.

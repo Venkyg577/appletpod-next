@@ -14,3 +14,10 @@
 13. Done 2026-12-12: FAQPage JSON-LD on /flipbooks.
 14. "Flipbook" collides with PDF page-turn tools (Flipsnack, FlippingBook, Paperturn own the results, seen 2026-12-12). /flipbooks title and H1 should lean on "interactive textbook" / "make a textbook interactive" wording (Q22). Needs Venky's yes: the Flipbooks name and pitch are approved copy.
 15. Directory candidate: theexpertroster.com/use-cases/agents lists Bengaluru AI agent studios. Venky to decide and submit (the run does not submit listings).
+16. Done 2026-12-19: /blog server HTML lists every post; "AI Agents for Founders" filter tab added.
+17. Agent build price is nowhere on the site (seen 2026-12-19). Cost queries are answered only by pages that state a range. Needs Venky: a price or range he is willing to publish for a first agent build, then a short section on the homepage or a /pricing page. Do not invent one.
+18. Em dashes in blog bodies (rule 3): 63 left across 8 older posts (branching-scenario 11, circuits 6, decimals 3, lab-safety 5, lti 21, why-interactive-content-fails 4, react-framework 5, beats-video 8). Two posts a week from here. The Hermes pipeline's newer posts are clean.
+19. Long blog titles: 8 older titles still run past 65 characters after the suffix cut (longest: decimals-place-value 100). Shortening them changes the H1 too, so it needs Venky's wording.
+20. Blog filter: 5 posts sit in clusters with no tab (Math Concepts 2, Science Concepts 1, Science Skills 1, Interactive Content Design 1). Either re-file them under the 4 tabs or leave them under All.
+21. Free tool (Monthly step 4), not built: kept out to hold the PR to a 10 minute review. Proposal: "Applet brief builder" on /free-applet's pattern, no signup: pick grade, subject and the misconception, get a one-page brief. Needs Venky's yes before a build.
+22. Comparison pages (Monthly step 3): still blocked on item 6.

@@ -41,3 +41,7 @@ No way to query ChatGPT, Perplexity or AI Overviews from this run. Proxy check u
 ### 2026-12-12 (web search proxy, 2 queries)
 - Q24 "who builds interactive flipbooks with embedded simulations for publishers": not named. All 8 results are PDF-to-flipbook tools (Flipsnack, FlippingBook, Paperturn, DCatalog) or tutorials. "Flipbook" reads to search as page-turn software, not as an interactive learning layer.
 - Q14 "AI agent studio Bengaluru, small custom builds for founder-led firms": not named. theexpertroster.com/use-cases/agents lists Bengaluru agent studios (CloseFuture). A directory listing there is a candidate for Venky to submit.
+
+### 2026-12-19 (web search proxy, 2 queries)
+- Q22 "how to make a textbook interactive without rebuilding it": not named. Results are forum threads (Reddit r/indesign and r/edtech, Tumult forum), two Medium posts and one FlipHTML5 guide. No studio or service page appears. Weak field: a plain how-to page could compete here.
+- Q12 "how much does it cost to build a custom AI agent for a small business in India": not named. All 8 results are agency cost pages (Tantrija, Bacancy, OrangeMantra, Signity, Vegavid, JPLoft, Reckona, Digirashtra) quoting from $2,500 up to $300,000. Every one states a price range in the first lines. appletpod.com states no price for agent work, so it cannot be quoted for this question.

@@ -12,3 +12,6 @@
 - 2026-12-05: em and en dashes removed from the /applets sections: FAQ, about, pilot, pricing, problem, final CTA, before/after mock (rule 3). /applets
 - 2026-12-12: em dashes removed from all /flipbooks sections (13 instances; rule 3). /flipbooks
 - 2026-12-12: FAQPage JSON-LD on /flipbooks in server HTML (6 questions, same text as the visible FAQ, shared via src/lib/flipbook-faqs.ts). /flipbooks
+- 2026-12-19: /blog now has all 27 posts in the server HTML (was the newest 6; 4 posts had no crawlable link from any page). "AI Agents for Founders" tab added to the blog filter (7 posts had no tab). /blog
+- 2026-12-19: blog post title suffix shortened from " | AppletPod Blog" to " | AppletPod" (5 fewer characters on 27 titles). /blog/[slug]
+- 2026-12-19: em dashes removed from two blog meta descriptions (rule 3). /blog/lab-safety-contamination-risk-assessment, /blog/lti-13-integration-challenges

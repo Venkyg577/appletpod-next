@@ -8,12 +8,12 @@ const steps = [
   {
     num: "01",
     title: "You send a chapter (or the whole book)",
-    desc: "PDF, print scan, EPUB, slides — whatever you have. We read it and find the spots where a student is most likely to get lost or fake understanding.",
+    desc: "PDF, print scan, EPUB, slides: whatever you have. We read it and find the spots where a student is most likely to get lost or fake understanding.",
   },
   {
     num: "02",
     title: "We build the interactive layer, reviewed by an instructional designer",
-    desc: "Each interaction — a manipulable simulation, a check-for-understanding, a drag-and-drop, instant feedback — is generated fast with our AI workflow, then reviewed by an experienced instructional designer so the pedagogy is right, not just the code.",
+    desc: "Each interaction (a manipulable simulation, a check-for-understanding, a drag-and-drop, instant feedback) is generated fast with our AI workflow, then reviewed by an experienced instructional designer so the pedagogy is right, not just the code.",
   },
   {
     num: "03",

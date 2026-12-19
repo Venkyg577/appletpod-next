@@ -30,7 +30,7 @@ export function Pilot() {
         >
           <p className="text-lg text-charcoal/60 leading-relaxed max-w-lg mx-auto">
             Pick one topic from your curriculum. We&apos;ll turn it into a
-            production-ready interactive applet — before you commit to anything
+            production-ready interactive applet, before you commit to anything
             bigger.
           </p>
 

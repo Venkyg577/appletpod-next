@@ -1,0 +1,69 @@
+---
+title: "Build One AI Agent Before You Build a Team of Them"
+slug: "one-agent-before-a-team-of-agents"
+description: "Two studies from one weekend say a tuned single agent often matches a team, and teams fail in ways single agents do not. What a founder should build first."
+author: "Venkatesh G"
+datePublished: "2026-12-21"
+dateModified: "2026-12-21"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["single agent vs multi-agent", "multi-agent AI for small business", "AI agent for small business", "should I use an AI agent", "how to build an AI agent"]
+status: "published"
+---
+
+Two agent studies were covered on the same weekend, and they land in the same place. One says a single tuned agent usually matches a team of agents for less money. The other says teams of agents fail in ways a single agent does not. If you are a founder about to commission "a team of agents", both are worth ten minutes.
+
+I have built both shapes, so I read them with some interest. My view is simple: start with one agent, and add a second only when you can name the reason.
+
+## What the two studies say
+
+The first is a Cambridge and Google Cloud AI Research study. I have only read a secondary summary of it: [explainx.ai's write-up](https://explainx.ai/blog/single-agent-matches-multi-agent-teams-cambridge-google-cloud-sonnet-5-gemini-3-8-flash-claimed-vs-verified-december-2026) of a report in The Decoder. As summarised there, optimised single agents matched or beat every multi-agent team the researchers tried. They typically cost less, sometimes a third as much, and ran up to three times as fast. The same write-up could not find the paper itself, and says so. Treat the numbers as reported, not confirmed.
+
+The direction has better support. The explainx post points to an earlier Google Research and MIT paper ([arXiv 2512.08296](https://arxiv.org/abs/2512.08296)) that tested 260 configurations. Teams helped on tasks that split cleanly into independent parts, and hurt badly on sequential ones. On a planning benchmark every multi-agent variant did worse, by 39 to 70 percent, according to the same summary.
+
+The second study is from Anthropic's Societal Impacts team, summarised by [Emergent](https://emergent.sh/news/claude-agent-teams-repeat-organizational-failures). It sampled about 50,000 Claude Code sessions that used subagents. The authors argue that coordination, not weak reasoning, is what drags teams down. In one internal case, agents used up a shared GitHub API limit in 23 of 24 hours. The study is self-reported by Anthropic, so read it as a field report and not a benchmark.
+
+## Why a founder should care
+
+Most small businesses do not have a parallel problem. They have a Monday morning problem. Someone reads the inbox, checks a sheet, finds three leads, drafts three replies. That is a sequence. Each step needs the output of the one before it.
+
+The Google Research numbers say sequential work is where teams do worst. So the instinct to build a "researcher agent, a writer agent and a reviewer agent" is, for a sequential job, a bet against the evidence.
+
+Say a founder runs a small logistics firm and wants help with daily delivery exceptions. One agent can read the exception list, look up the order, and draft the message to the customer. Splitting that into three agents adds two handoffs. Each handoff is a place where context gets dropped and a place where you pay for tokens again. The work did not become more parallel because you drew more boxes.
+
+## What I have seen in my own builds
+
+I have shipped both shapes, and I will not pretend the lesson is clean.
+
+The applet factory is eight agents. It takes a slide storyboard and returns a tested interactive applet. It is live and it works. But the eight are not a committee. The job has real stages: build, test, fix. Each stage produces something the next one can check. I would not call that a team for the sake of a team.
+
+The content agents are different. That was five agents that researched and drafted LinkedIn posts into one dashboard. They ran in production, and then I retired them. I will not claim a study explains why. What I can say is that five agents is a lot of surface to watch for a task one careful process could have done, and I was the one watching it.
+
+That is the cost nobody puts on the architecture slide. Every agent you add is one more thing to monitor, one more place a failure can hide, and one more instruction file that grows.
+
+## Where a second agent earns its place
+
+The explainx summary lists reasons that hold up in my experience. A second agent makes sense when:
+
+1. The subtasks are truly independent and can run side by side.
+2. You need a separate permission boundary, for example one agent that can read the books and another that can send email.
+3. You want a reviewer whose only job is to check the first agent's work.
+
+The third is the one I use most. A checker that sees the output and the source, and does nothing else, catches things the author agent will not. It is also cheap to run, because it reads and does not act.
+
+Weak reasons are the ones that look like an org chart. If your design is named after job titles, ask what each box does that the one before it cannot.
+
+## A test to run before you build the team
+
+You do not need a research lab for this. Take ten real examples of the work. Run one agent with sharp instructions and only the tools it needs. Count how many it gets right, and what it cost. Write the number down.
+
+Only then build the team version, and give it the same ten examples and the same budget. The explainx post makes the fairness point well: if the team spent three times the tokens, you have measured spending, not design. If the team does not beat the single agent on your ten, you have saved yourself a build and a monthly bill.
+
+I would add one step the studies do not cover. Before either version, write down what a good result looks like, in your own words. About 4,000 cold emails went out from my setup and almost nobody replied, because the judgment was in my head and never on paper. No agent count fixes that.
+
+## The question to ask your builder
+
+If someone proposes five agents for your business, ask one thing: what does the second agent do that the first cannot, and how will we know it did it? If the answer is a role name and not a measurable job, start with one.
+
+If you are weighing this for your own business, I am happy to look at the workflow with you in a [30-minute call](https://cal.com/venkatesh.g/30min). You can see what I have built on the [work page](/work).

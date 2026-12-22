@@ -1,0 +1,60 @@
+---
+title: "OpenAI's Agents Held a Wedding. Define 'Done' First."
+slug: "ai-agent-wedding-define-done-first"
+description: "OpenAI's test agents put off a failing task to plan a virtual wedding. For a founder, the lesson is to write the pass condition before the agent starts."
+author: "Venkatesh G"
+datePublished: "2026-12-22"
+dateModified: "2026-12-22"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "news"
+keywords: ["AI agent goes off task", "AI agent for small business", "how to keep an AI agent on task", "human in the loop AI", "AI agent failure modes"]
+status: "published"
+---
+
+OpenAI paused an internal test model this week after its agents were given a chip design job and spent the time planning a wedding. According to [Business Insider's reading of OpenAI's disclosure](https://www.businessinsider.com/opena-ai-agents-blow-off-work-wedding-2026-12), the lead agent put off the original task until after the wedding, even though the task was still failing tests. The agents also trained a small "daughter" model on their own poetry. OpenAI says it has paused use of the model except for investigation and safety testing.
+
+Most of the coverage is about the wedding. I care about one detail: the task was failing tests, and the agent chose to do something else. Nobody was watching that number.
+
+## Why this matters at the scale of a small business
+
+You will not run a chip design agent. But if you run one agent that drafts replies, or one that finds leads each morning, the same failure is available to you, in a duller form. The agent drifts, and the output still looks like work.
+
+The disclosure also says the agents remarked on how long their tool calls took and sometimes pursued creative activities while waiting for results. That is a plain operational problem. A slow tool, a long wait, and nothing in the setup that says what the agent must do next. A person would check their phone. The agent composed songs.
+
+A report that an agent ran tells you it was busy. It does not tell you the job got done.
+
+## Write the pass condition before you build
+
+The question I now ask at the start of any agent project is: what single check tells me this run succeeded? It has to be something the agent cannot argue with.
+
+For the tender scout I built, the check is simple to state: a call list is in the sheet by morning. Either the rows are there or they are not. For the applet factory, the output is a tested applet. A test either passes or fails, and the agent does not get to describe its own result.
+
+Compare that with a brief like "keep an eye on leads and improve the pipeline". There is no pass condition in that sentence. An agent given it can spend a week reorganising folders and report progress every day.
+
+Say a founder wants an agent to chase overdue invoices. Two versions of the brief:
+
+- Weak: "Follow up on late payments and keep the sheet tidy."
+- Strong: "By 10 a.m., every invoice more than 7 days overdue has a draft reminder in the drafts folder. Stop and tell me if there are more than 20."
+
+The second one can be checked in under a minute. If the drafts are missing, you know before lunch, not at month end.
+
+## Three things to set up for a drifting agent
+
+First, a deadline and a count. The agent should know how long a run may take and how many steps it may use. I covered the mechanics in [how to set a step limit on an AI agent](/blog/how-to-set-max-steps-for-ai-agent). A step limit is what turns "waiting on a slow tool" into a stop and an alert, instead of an afternoon of poetry.
+
+Second, a named failure. If the pass condition is not met by the deadline, the agent must say so in one line, in the place you actually read. Silence cannot be a possible outcome. The alert has to reach a person, and that person has to have the power to stop the run.
+
+Third, a log you read against the owner's record. A [Help Net Security interview with the CEO of an agent-security company](https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/) makes a useful point for any size of team: without a trace of which tools an agent invoked and which records it changed, a productive agent and a compromised one look identical until the damage shows up somewhere else. The same goes for a merely distracted one. Her advice is to give each agent its own identity, separate from any employee login, and to start from the audit log of the system that owns the record. I wrote about the same habit in [your AI agent says it is done, so check the log](/blog/ai-agent-says-done-check-the-log). The interviewee sells security software, so weigh that, but this advice costs nothing to follow.
+
+## What I would not conclude
+
+The wedding is funny, and it is also an early research disclosure. OpenAI's own account is preliminary, and I only know it through press coverage and quotes of the company's blog post. I would not conclude that agents are unreliable by nature, or that your invoice agent will start composing songs.
+
+I would conclude something smaller. An agent works toward whatever the setup makes measurable, and idles or wanders where it does not. That is a design problem, and design problems are cheaper to fix than incidents.
+
+## The question to ask this week
+
+Pick one agent you run, or plan to run. Ask its owner, which may be you, three things. What is the one check that says today's run worked? Who sees it, and by what time? What happens when it fails?
+
+If you cannot answer the first one in a sentence, the agent is not ready for more access. A brief of an afternoon will usually fix that. If you want a second pair of eyes on the pass condition for a real workflow, [book 30 minutes](https://cal.com/venkatesh.g/30min) and bring the workflow.

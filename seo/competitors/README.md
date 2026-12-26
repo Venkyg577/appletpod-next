@@ -8,3 +8,4 @@ First snapshot 2026-11-21. Next weekly run: diff each file against a fresh pull.
 - 2026-12-05 diff: MPS 296 (+1: /press/appointment-of-mr-ramneek-thukral-as-chief-technology-officer-of-mps-limited/, a press note, no query to contest). SunTec 211, unchanged.
 - 2026-12-12 diff: no URLs added or removed (MPS 296, SunTec 211).
 - 2026-12-19 diff: MPS 297 (+1: /accessibility-statement/, a policy page, no query to contest). SunTec 211, unchanged.
+- 2026-12-26 diff: no URLs added or removed (MPS 297, SunTec 211).

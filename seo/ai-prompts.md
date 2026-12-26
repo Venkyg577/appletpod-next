@@ -45,3 +45,7 @@ No way to query ChatGPT, Perplexity or AI Overviews from this run. Proxy check u
 ### 2026-12-19 (web search proxy, 2 queries)
 - Q22 "how to make a textbook interactive without rebuilding it": not named. Results are forum threads (Reddit r/indesign and r/edtech, Tumult forum), two Medium posts and one FlipHTML5 guide. No studio or service page appears. Weak field: a plain how-to page could compete here.
 - Q12 "how much does it cost to build a custom AI agent for a small business in India": not named. All 8 results are agency cost pages (Tantrija, Bacancy, OrangeMantra, Signity, Vegavid, JPLoft, Reckona, Digirashtra) quoting from $2,500 up to $300,000. Every one states a price range in the first lines. appletpod.com states no price for agent work, so it cannot be quoted for this question.
+
+### 2026-12-26 (web search proxy, 2 queries)
+- Q3 "what does a custom interactive math applet cost for a publisher": not named. Results are licence and platform pricing (AlgebraKit, GeoGebra, Wiris, Learnosity) plus one Upwork listing. No page gives a commissioned-build price. /applets does state prices, so it could answer this.
+- Q16 "who can automate a tender monitoring pipeline, small business India, custom AI agent": not named. Results are ready-made tender platforms (Botminds, Tenders Agent, BidShakti, TenderKart, Minaions). No custom-build studio appears.

@@ -15,3 +15,5 @@
 - 2026-12-19: /blog now has all 27 posts in the server HTML (was the newest 6; 4 posts had no crawlable link from any page). "AI Agents for Founders" tab added to the blog filter (7 posts had no tab). /blog
 - 2026-12-19: blog post title suffix shortened from " | AppletPod Blog" to " | AppletPod" (5 fewer characters on 27 titles). /blog/[slug]
 - 2026-12-19: em dashes removed from two blog meta descriptions (rule 3). /blog/lab-safety-contamination-risk-assessment, /blog/lti-13-integration-challenges
+- 2026-12-26: two 404 links to /comparing-fractions/ now point to /work/comparing-fractions. /blog/assess-student-work-done-with-ai, /blog/custom-textbooks-learning-gains-evidence
+- 2026-12-26: em dashes removed from two older posts (rule 3). /blog/decimals-place-value-misconception, /blog/why-interactive-content-fails

@@ -21,7 +21,7 @@ const comparisons = [
     solution: "React code. Works everywhere, offline included. Source files are yours.",
   },
   {
-    problem: "Agencies charge $1,500–15,000+ per module. It still takes weeks. You still get a slide deck.",
+    problem: "Agencies charge $1,500 to $15,000+ per module. It still takes weeks. You still get a slide deck.",
     solution: "AppletPod starts at ~$175 per applet. Delivered in 5 days. Students actually interact with it.",
   },
 ];

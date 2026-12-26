@@ -1,0 +1,61 @@
+---
+title: "Your Agents Run All Night. Who Reviews Them?"
+slug: "who-reviews-your-ai-agents-work"
+description: "A startup CEO says five to eight agents cost her 5 to 10 extra hours a week. Before you add agents, count the review hours they create."
+author: "Venkatesh G"
+datePublished: "2026-12-25"
+dateModified: "2026-12-25"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["how many AI agents can one person manage", "AI agent review time", "AI agents for small business", "should I use an AI agent", "human in the loop AI"]
+status: "published"
+---
+
+Amrita Bhasin runs Sotira, a software company with four developers. In a [Business Insider essay](https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12) she says she can manage five to eight agents at once, and that she now works about five to 10 more hours a week than before she started using them. Her line that stayed with me: people advertise agents as "feet up, agents working", and that is not the reality.
+
+She is describing a cost most agent pitches leave out. The agent's hours are cheap. Your review hours are not.
+
+## The agent is not the bottleneck
+
+Bhasin lists what she has to hold in her head for each agent: what she asked for, where it left off, what it needs from her, and whether the output is good enough. Then she jumps between unrelated jobs, a keynote video, a customer deck, a website. She says the productivity gains are real. She also says the cognitive load is real.
+
+None of this is a complaint about the technology. It is arithmetic. If each agent produces output that needs five minutes of a human's judgment, eight agents produce forty minutes of judgment work per round, and the rounds do not stop when you go to bed. The agent can stay up and work. In her words, she cannot give it feedback anymore, because she needs to sleep.
+
+I have no study to quote on how many agents one person can supervise. Her five to eight is one founder's number, from one essay. But the shape of the problem matches what I have seen in my own builds.
+
+## What I saw with my own agents
+
+I built five content agents that researched and drafted LinkedIn posts into one dashboard. They ran in production, and then I retired them. Five agents meant five sources of drafts, all landing on one person to read.
+
+The tender scout is a different shape, and it is still live. It reads redevelopment tender notices from sites and newspapers, runs OCR, classifies them, and puts a call list in a sheet every morning. A Mumbai real-estate developer uses it. What the human gets is one sheet. The agent can work overnight, and nobody has to answer it overnight.
+
+Both are agent systems. They differ in what they ask of the human: many streams of output in one case, a single artifact in the other. I am not claiming that difference alone is why one was retired. I am saying it is the first thing I would check.
+
+## Design the review before the agent
+
+Before you commission an agent, write down four things.
+
+First, who reviews its output, by name. If the answer is "the founder", count that as a cost, because it is the most expensive hour in the company.
+
+Second, when. A fixed daily slot beats "whenever it finishes". Bhasin says she had to turn off notifications at dinner and keep a sleep schedule. That is a fix applied after the fact. You can build it in from the start.
+
+Third, how big the review unit is. A sheet of 30 rows you can scan in ten minutes is a good unit. Eight agents pinging you in eight different tools is not.
+
+Fourth, what happens if nobody reviews it. If the answer is "it keeps going", you have designed a system whose failures pile up quietly. If the answer is "it stops and waits", the cost of your absence is a delay, not a mess. I wrote about [setting a step limit](/blog/how-to-set-max-steps-for-ai-agent) for the same reason, and about [what an agent should not be allowed to do](/blog/ai-agent-decide-what-it-cannot-do).
+
+## A scenario, to make it concrete
+
+Say a founder runs a small logistics firm and adds three agents: one drafts customer replies, one chases pending invoices, one summarises the day's delivery exceptions. Each takes the founder 15 minutes a day to check properly. That is 45 minutes, and it is only 45 if the three arrive together. If they arrive through three channels at random times, the real cost is the interruptions, not the minutes.
+
+Now change one thing. All three write into one sheet, one row per item, with the source attached. The founder reads it at 9 am. Same agents, same work, one review slot. The difference is entirely in how the human side was designed.
+
+This is also why I argue for [one agent before a team of agents](/blog/one-agent-before-a-team-of-agents). Each agent you add is another stream of output that someone has to judge. The model cost of the second agent is small. The attention cost is what you are actually buying.
+
+## The question to ask before you build
+
+Count the people who would have to review the agent's work, and the hours that takes each week. If that number is higher than the hours the agent saves, you have not bought time back. You have built yourself a second job.
+
+Start with the agent whose output you can check in one sitting. Run it for two weeks and write down the minutes you spend reviewing it each day. That number, not the demo, tells you whether the next agent is worth adding.
+
+If you want help working that out for a specific task, I do it in a [30-minute call](https://cal.com/venkatesh.g/30min). Bring the task, and who checks it today.

@@ -1,0 +1,53 @@
+---
+title: "NCERT Is in 22 Languages. The Interactive Layer Is Not."
+slug: "ncert-22-languages-interactive-layer"
+description: "Translating a textbook is a text job. Translating an applet means every label, hint and feedback line was built to be swapped. Ask your vendor before you commit."
+author: "Venkatesh G"
+datePublished: "2026-12-26"
+dateModified: "2026-12-26"
+cluster: "3-building-products"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["NCERT textbooks in regional languages", "multilingual interactive content", "translate interactive learning content", "NCERT 22 languages"]
+status: "published"
+---
+
+On December 23 the Education Ministry told the Rajya Sabha that NCERT textbooks for Classes 1 to 8 are now translated into all 22 languages of the Eighth Schedule. [EdexLive reports](https://www.edexlive.com/news/ncert-textbooks-for-classes-1-to-8-now-translated-into-all-22-scheduled-languages) that they are being served through DIKSHA, ePathshala and the NCERT website. The list includes Tamil, Telugu, Malayalam, Kannada and Urdu, plus Bodo, Dogri and Santali.
+
+That is a large piece of work, and the policy reason is sound. NEP 2020 recommends the home language as the medium of instruction until at least Class 5. But a translated book is a translated book. If you build interactive content for those classes, the translation did not touch your problem. It created it. I wrote earlier about [what counts as interactive](/blog/ncert-interactive-learning-what-counts); this is the build side of the same question.
+
+## A textbook translates once. An applet translates every time it moves
+
+A book is a fixed sequence of words. Translate it, typeset it, done. The words sit in one order and a reviewer can read them in one pass.
+
+An applet is different. Its words are scattered across a screen and appear only when the learner does something. A button label. A hint after the second wrong try. A feedback line that names the number the student typed. A slider unit. A caption that changes when a shape changes. Most of these are not in any storyboard document, because they are produced by code at the moment of use.
+
+I have not audited anyone's product for this, so here is the scenario, not a case study. Say a team ships a fractions applet with 60 learner-facing strings. The storyboard lists 22 of them. The other 38 are hints, error lines and captions a developer typed straight into the code. The translator receives 22. The Tamil edition goes out with English hints in the middle of a Tamil screen, and someone finds out when a teacher complains.
+
+## Three places it breaks
+
+These are the failures I would check for first. I have not tested any specific NCERT-aligned product, so treat this as a checklist, not a verdict.
+
+**Strings built from pieces.** Say an applet writes "You chose 3 of 8 parts" by joining "You chose", a number, "of", a number and "parts". English word order happens to work. In Telugu, Tamil or Urdu the verb comes at the end and the number may need a different form. A joined sentence cannot be translated word by word. The whole sentence has to be one translatable unit with blanks in it.
+
+**Text that does not fit.** A label that fits in English can run longer in another language, and a button sized to the English word clips or wraps. Scripts also differ in height, so line spacing that looks fine in Latin letters can cut off marks in Malayalam or Kannada. You only find this by looking at the real screen in each script.
+
+**Text drawn into the picture.** If the diagram labels were exported as part of an image, they cannot be translated. Someone redraws every diagram once per language. At 22 languages that is the cost that kills the plan.
+
+## What to ask a vendor before you commit
+
+Before you plan a multi-language release of any interactive content, ask three things.
+
+First, where do the strings live? The right answer is one file per language, with every learner-facing word in it, including hints and error messages. If the answer is "in the code", each language is a code change.
+
+Second, can you show me the longest language on the real screen? Not a mock-up. The build, in that script, with a wrong answer entered so the feedback line appears.
+
+Third, who reads it? A native speaker who knows the subject has to play the applet, not read a spreadsheet of strings. A maths term translated correctly in isolation can still be wrong for how the chapter introduces it.
+
+## Why this matters more at 22 than at 2
+
+With two languages, you can fix problems by hand. At 22, the only workable design is one build and 22 string files. That has to be decided when the applet is designed, because retrofitting it means opening every interaction and pulling the text out.
+
+This is also an argument for starting small. Pick one chapter and one language outside Hindi and English. Run that first. It is cheaper to decide at design than to retrofit, and it applies to any [interactive applet](/applets) you commission. The strings you did not know you had will show up in a week, not after the full release.
+
+If you have an interactive product for Classes 1 to 8 today, here is a question for your own team: if NCERT's Tamil edition went live tomorrow, how many places in your product would you have to open to make it match?

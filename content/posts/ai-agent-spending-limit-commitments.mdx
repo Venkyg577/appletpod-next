@@ -1,0 +1,59 @@
+---
+title: "Your AI Agent's Spending Limit Should Count Commitments"
+slug: "ai-agent-spending-limit-commitments"
+description: "A Rs 25,000 cap on an AI agent means little if it can sign a 12-month plan. Cap total commitment, and enforce the cap in the tool, not the prompt."
+author: "Venkatesh G"
+datePublished: "2026-12-29"
+dateModified: "2026-12-29"
+cluster: "4-agents-for-founders"
+pillar: false
+freshnessType: "evergreen"
+keywords: ["AI agent spending limit", "AI agent permissions", "AI agent liability", "human in the loop AI", "AI agent for small business"]
+status: "published"
+---
+
+Say you give a purchasing agent a limit of Rs 25,000 per purchase. It finds a software tool at Rs 20,000 a month. That is under the limit, so it buys. The plan has a 12-month minimum and auto-renews. You have just committed Rs 2,40,000, and no rule you wrote was broken.
+
+This is a scenario, not a client story. But it is the failure I would check for first in any agent that can spend money, because the limit most people write is on the wrong thing.
+
+## A limit on payments is not a limit on exposure
+
+A payment is one event. A commitment is everything that event obliges you to pay later. Monthly plans, annual minimums, renewal clauses and early-termination fees all sit outside the number on the checkout page.
+
+A [recent HackerNoon piece](https://hackernoon.com/your-ai-agent-just-signed-a-contract-congratulations-you-might-be-liable) works through the same trap with a procurement agent: a purchasing limit of £500, a £300 a month subscription, a 12-month minimum, so £3,600 of obligation. The agent stays inside its limit and still creates a much bigger liability. The author's point is that you have to look at total financial exposure, not the first transaction value.
+
+So the first thing I would ask about any agent that can buy anything is: what is the number it is actually capped on? If the answer is "the amount charged today", it is capped on the smallest part of the risk.
+
+## A limit in the prompt is a sentence
+
+The same piece draws a distinction I agree with. Telling an agent in its system prompt not to spend more than a set amount is very different from a payment tool that physically refuses anything above it. If the tool can authorise a much larger amount, you have not built a limit. In the author's words, you have a large capability with a politely worded suggestion.
+
+I wrote about the same thing in [Before Your AI Agent Does Anything, Decide What It Can't Do](/blog/ai-agent-decide-what-it-cannot-do). A model reads your rule, weighs it against the goal you gave it, and can reason its way past it. A credential that cannot do the thing has no such weakness.
+
+For spending, that means three concrete controls, all outside the model.
+
+First, give the agent its own card or payment credential with a hard cap, set at the bank or payment provider. Not your company card.
+
+Second, make the agent unable to accept terms. If a purchase needs a signup form, a click-through agreement or a recurring plan, the agent stops at the draft and a person completes it. The agent can find the tool, compare three options and write up the recommendation. It cannot press the final button.
+
+Third, put the cap on total commitment. A person approves anything with a term longer than one month, any auto-renewal, and any cancellation fee, whatever the first charge is.
+
+## Who is liable is a different question
+
+The HackerNoon author also covers the legal side. The Law Commission of England and Wales looked at this in a [July 2025 discussion paper](https://lawcom.gov.uk/publication/artificial-intelligence-and-the-law-a-discussion-paper/), including the chance of gaps in legal responsibility. The article's reading is that responsibility could sit with the developer, the supplier, the business deploying the agent, or several of them at once. What a business should not assume is that putting an AI in the loop removes the obligations it already had.
+
+I am not a lawyer, and that paper is about English law. I am not sure how an Indian court would treat a contract an agent accepted on a company's behalf. I would not want to find out on a Rs 2,40,000 invoice. The practical answer does not need the law settled: if the agent cannot accept terms, the question never comes up.
+
+## What I do in builds
+
+The tender scout I built for a Mumbai real-estate developer reads tender notices and puts a call list in a Google Sheet every morning. Its output is a sheet. It cannot spend, sign or send anything, so there is no limit to get wrong.
+
+That is the default I recommend for a first version. Most agents I am asked about do not need to spend money at all. They need to find the option and hand a person a draft. The cases where an agent should pay for something itself are rare, and I would add them only after the draft-and-approve version has run for a few weeks. A first working version of the draft-and-approve kind takes about two weeks.
+
+If you do give an agent a card, also read [Can You Undo What Your AI Agent Just Did?](/blog/can-you-undo-what-your-ai-agent-did). A subscription you cannot cancel is the clearest example of an action you cannot undo.
+
+## One check this week
+
+Open the agent's settings and answer this: what is the largest total amount it could oblige you to pay without a person saying yes? Include renewals and cancellation fees. If you cannot work that number out in a minute, the limit is not real yet.
+
+If you have an agent in mind and are unsure where its limits sit, [bring me that one task](/). Thirty minutes is enough to tell you what it should be allowed to touch.

@@ -20,7 +20,7 @@ export function FlipbooksProblem() {
         </h2>
         <div className="mt-8 space-y-5 text-lg text-charcoal/70 leading-relaxed">
           <p>
-            You have the content. Textbooks, course PDFs, training manuals —
+            You have the content. Textbooks, course PDFs, training manuals,
             written by people who know the subject cold.
           </p>
           <p>
@@ -31,7 +31,7 @@ export function FlipbooksProblem() {
             the thing and find out if they actually got it.
           </p>
           <p>
-            Fixing that usually means commissioning new interactive content —
+            Fixing that usually means commissioning new interactive content:
             agencies, long timelines, four people between you and the output,
             and a rebuild of material you already own.
           </p>

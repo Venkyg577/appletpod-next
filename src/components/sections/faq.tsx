@@ -3,29 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-
-const faqs = [
-  {
-    q: "How fast can you really deliver?",
-    a: "Most applets are delivered within 5 business days. Complex simulations with custom logic may take 7–10 days. We'll give you a realistic timeline upfront — no surprises.",
-  },
-  {
-    q: "What if I don't have polished content — just rough notes?",
-    a: "That's fine. Most clients send us raw curriculum — slides, textbooks, even recordings. We extract the learning objectives and figure out what should become interactive.",
-  },
-  {
-    q: "Do the applets work with our LMS?",
-    a: "Yes. Every applet is offline-ready and can be configured to work with your LMS. They work standalone on any device, with or without LMS integration.",
-  },
-  {
-    q: "What if I need changes after delivery?",
-    a: "You get the source files. You can make changes yourself or come back to us. We include one round of revisions in every project.",
-  },
-  {
-    q: "How is this different from hiring a freelancer on Upwork?",
-    a: "Freelancers build from templates. We build custom from your curriculum. Every applet is reviewed by an experienced instructional designer — not just a developer checking if the code runs. And we deliver in days, not weeks.",
-  },
-];
+import { appletFaqs as faqs } from "@/lib/applet-faqs";
 
 function FaqItem({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false);
@@ -95,7 +73,7 @@ export function Faq() {
           >
             Venkatesh@appletpod.com
           </a>{" "}
-          — we respond within 24 hours.
+          and we respond within 24 hours.
         </p>
       </div>
     </section>

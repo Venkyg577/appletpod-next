@@ -35,7 +35,7 @@ export function About() {
             <div className="w-28 h-28 md:w-36 md:h-36 rounded-full overflow-hidden border-4 border-accent/20">
               <Image
                 src="/ProfilePhoto.jpg"
-                alt="Venkatesh G — AppletPod"
+                alt="Venkatesh G, AppletPod"
                 width={144}
                 height={144}
                 className="object-cover w-full h-full"
@@ -47,7 +47,7 @@ export function About() {
           <div className="flex-1">
             <blockquote className="text-xl md:text-2xl font-heading font-semibold text-charcoal/80 italic leading-snug border-l-4 border-accent pl-5 mb-6">
               &ldquo;I spent a decade at BYJU&apos;S understanding how people actually
-              learn. Now I build the same quality — independently, faster, with
+              learn. Now I build the same quality: independently, faster, with
               AI.&rdquo;
             </blockquote>
 
@@ -60,7 +60,7 @@ export function About() {
               </p>
               <p>
                 I&apos;ve lived at the intersection of pedagogy, technology, and scale
-                for over a decade — not as a developer guessing at instructional
+                for over a decade. Not as a developer guessing at instructional
                 design, but as someone who understands both deeply.
               </p>
               <p className="font-semibold text-charcoal">

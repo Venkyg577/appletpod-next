@@ -47,7 +47,7 @@ export function TheShift() {
           >
             applet
           </a>{" "}
-          added. Nothing rewritten. The student can&apos;t skim past it — they
+          added. Nothing rewritten. The student can&apos;t skim past it. They
           have to engage, and they get told the moment they&apos;re wrong.
         </p>
 

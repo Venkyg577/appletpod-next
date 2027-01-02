@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { Maximize2 } from 'lucide-react';
 import { TrackedLink } from '@/components/analytics/tracked-link';
 
@@ -36,7 +37,12 @@ export function AppletEmbed({ slug, title, demoUrl }: AppletEmbedProps) {
           />
         </div>
       </div>
-      <p className="text-sm text-charcoal/50 text-center mt-2">Try the interactive applet above</p>
+      <p className="text-sm text-charcoal/50 text-center mt-2">
+        Try the interactive applet above, or open the{" "}
+        <Link href={`/work/${slug}`} className="underline hover:text-charcoal">
+          {title} applet page
+        </Link>
+      </p>
     </div>
   );
 }

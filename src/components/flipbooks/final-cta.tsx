@@ -23,7 +23,7 @@ export function FlipbooksFinalCta() {
         <p className="mt-6 text-lg text-white/60 max-w-xl mx-auto leading-relaxed">
           Pick the chapter your students struggle with most. We&apos;ll turn one
           page into a live interactive Flipbook so you can see the quality, the
-          speed, and exactly what changes for the learner — before committing to
+          speed, and exactly what changes for the learner, before committing to
           anything bigger.
         </p>
 
@@ -43,7 +43,7 @@ export function FlipbooksFinalCta() {
             Book a Call <MoveRight className="w-5 h-5" />
           </a>
           <p className="mt-6 text-white/40 text-sm">
-            Or email directly —{" "}
+            Or email directly:{" "}
             <a
               href="mailto:Venkatesh@appletpod.com"
               className="text-accent hover:text-accent-hover underline underline-offset-2 transition-colors duration-200 cursor-pointer"

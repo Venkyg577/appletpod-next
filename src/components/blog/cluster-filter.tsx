@@ -9,6 +9,7 @@ const clusters = [
   "Interactive Learning Design",
   "AI + EdTech",
   "Building EdTech Products",
+  "AI Agents for Founders",
 ];
 
 const POSTS_PER_PAGE = 6;
@@ -18,7 +19,6 @@ export function ClusterFilter({ posts }: { posts: BlogPostMeta[] }) {
   const [visibleCount, setVisibleCount] = useState(POSTS_PER_PAGE);
 
   const filtered = active === "All" ? posts : posts.filter((p) => p.cluster === active);
-  const visible = filtered.slice(0, visibleCount);
   const hasMore = visibleCount < filtered.length;
 
   function handleClusterChange(cluster: string) {
@@ -55,8 +55,12 @@ export function ClusterFilter({ posts }: { posts: BlogPostMeta[] }) {
       ) : (
         <>
           <div className="grid gap-5 md:grid-cols-2">
-            {visible.map((post) => (
-              <BlogCard key={post.slug} post={post} />
+            {/* Every post is in the server HTML so crawlers can reach it.
+                Posts past the visible count are hidden until "Show more". */}
+            {filtered.map((post, i) => (
+              <div key={post.slug} className={i < visibleCount ? "contents" : "hidden"}>
+                <BlogCard post={post} />
+              </div>
             ))}
           </div>
 

@@ -17,7 +17,7 @@ There's a pattern that shows up in almost every EdTech project we've worked on. 
 
 The instinct is to blame the teachers, the students, or the platform. But after shipping over a hundred interactive applets across K-8 math, science, and language learning, the pattern is clear: most interactive content fails because it treats interaction as decoration rather than scaffolding.
 
-This isn't a technology problem. The tools are better than they've ever been. It's a design problem — specifically, a misunderstanding of what "interactive" means in an educational context and how learners actually build mental models through manipulation and feedback.
+This isn't a technology problem. The tools are better than they've ever been. It's a design problem: specifically, a misunderstanding of what "interactive" means in an educational context and how learners actually build mental models through manipulation and feedback.
 
 ## The decoration trap
 
@@ -41,13 +41,13 @@ Compare this to a well-designed simulation where a student adjusts a slider and 
 
 The most effective interactive content we've built shares one trait: every interaction produces meaningful, immediate feedback that connects to the underlying concept.
 
-In a fractions applet, this means showing the visual representation change as the student manipulates numerators and denominators. Not just "correct" or "incorrect," but a continuous visual that makes the relationship between numbers and quantities visceral. When a student drags a slider to change 3/4 to 6/8, they see the fraction bar subdivide while the shaded area stays the same. The equivalence isn't told to them — they see it happen.
+In a fractions applet, this means showing the visual representation change as the student manipulates numerators and denominators. Not just "correct" or "incorrect," but a continuous visual that makes the relationship between numbers and quantities visceral. When a student drags a slider to change 3/4 to 6/8, they see the fraction bar subdivide while the shaded area stays the same. The equivalence isn't told to them. They see it happen.
 
 This sounds obvious. But it requires designing the interaction and the content simultaneously, not designing content first and "adding interactivity" later. The feedback loop **is** the content.
 
 Here's what that looks like in practice across different subjects:
 
-**Mathematics (fractions, geometry, algebra).** The visual representation is the primary teaching mechanism. Students manipulate quantities directly — dragging fraction bars, moving vertices of shapes, adjusting coefficients of equations — and the visual output updates continuously. There are no "submit" buttons. The learning happens during manipulation, not after it.
+**Mathematics (fractions, geometry, algebra).** The visual representation is the primary teaching mechanism. Students manipulate quantities directly (dragging fraction bars, moving vertices of shapes, adjusting coefficients of equations), and the visual output updates continuously. There are no "submit" buttons. The learning happens during manipulation, not after it.
 
 **Science (physics simulations, biology models).** The interaction controls variables in a system. Students change one input and observe the effect on outputs. A pendulum simulation where you adjust mass, length, and angle teaches period relationships through experimentation. The student forms a hypothesis ("heavier pendulums swing slower"), tests it by adjusting the mass slider, and sees the result immediately.
 
@@ -63,7 +63,7 @@ Give learners a sandbox with boundaries. A geometry tool where they can move ver
 
 The key word is **constrained**. Open-ended tools like blank canvases or general-purpose calculators overwhelm most K-8 learners. They don't know what to explore. But when you say "move any vertex of this triangle and watch what happens to the angles," you've given them a specific investigation within a safe boundary. They can't break anything. They can't get lost. And every manipulation reveals a geometric truth.
 
-We've found that the ideal constraint ratio is roughly 80/20 — 80% of the interface is fixed (the problem setup, the visual framework, the measurement labels) and 20% is manipulable (specific handles, sliders, or drag points). This ratio keeps the learner focused while still giving them agency.
+We've found that the ideal constraint ratio is roughly 80/20: 80% of the interface is fixed (the problem setup, the visual framework, the measurement labels) and 20% is manipulable (specific handles, sliders, or drag points). This ratio keeps the learner focused while still giving them agency.
 
 ### 2. Progressive disclosure through interaction
 

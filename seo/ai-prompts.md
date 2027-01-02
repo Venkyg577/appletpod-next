@@ -49,3 +49,7 @@ No way to query ChatGPT, Perplexity or AI Overviews from this run. Proxy check u
 ### 2026-12-26 (web search proxy, 2 queries)
 - Q3 "what does a custom interactive math applet cost for a publisher": not named. Results are licence and platform pricing (AlgebraKit, GeoGebra, Wiris, Learnosity) plus one Upwork listing. No page gives a commissioned-build price. /applets does state prices, so it could answer this.
 - Q16 "who can automate a tender monitoring pipeline, small business India, custom AI agent": not named. Results are ready-made tender platforms (Botminds, Tenders Agent, BidShakti, TenderKart, Minaions). No custom-build studio appears.
+
+### 2027-01-02 (web search proxy, 2 queries)
+- Q13 "can someone build me a custom AI agent in two weeks, small business studio": not named. 19 results, mostly Upwork and Fiverr listings, plus Azumo, Leanware, Emergent and one Contra freelancer. The summary said no result confirmed a two week turnaround from a studio. The AppletPod homepage makes that exact claim.
+- Q21 "examples of discovery-based interactive maths applets for middle school": not named. Results are free libraries (GeoGebra, NCTM Illuminations, PhET, NLVM, Polypad). The summary said few describe discovery-based design.

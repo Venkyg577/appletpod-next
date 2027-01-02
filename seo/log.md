@@ -17,3 +17,6 @@
 - 2026-12-19: em dashes removed from two blog meta descriptions (rule 3). /blog/lab-safety-contamination-risk-assessment, /blog/lti-13-integration-challenges
 - 2026-12-26: two 404 links to /comparing-fractions/ now point to /work/comparing-fractions. /blog/assess-student-work-done-with-ai, /blog/custom-textbooks-learning-gains-evidence
 - 2026-12-26: em dashes removed from two older posts (rule 3). /blog/decimals-place-value-misconception, /blog/why-interactive-content-fails
+- 2027-01-02: two more 404 links fixed: /biology-lab/ and /comparing-fractions/ now point to /work/<slug>. /blog/cbse-on-screen-marking-show-the-working, /blog/screen-time-laws-content-not-minutes
+- 2027-01-02: caption under every embedded applet now links to that applet's /work page (5 posts). /blog/circuits-parallel-series-misconception and siblings
+- 2027-01-02: em dashes removed from two older posts (rule 3). /blog/circuits-parallel-series-misconception, /blog/lab-safety-contamination-risk-assessment
